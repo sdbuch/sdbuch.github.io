@@ -1,15 +1,28 @@
 ---
 layout: page
-title: Past Updates
+title: Past Academic Updates
 description: Archived updates from the homepage.
 permalink: /past_updates/
 ---
+
+- **3rd Conference on Parsimony and Learning:** I co-organized the [third Conference on Parsimony and Learning (CPAL)](https://cpal.cc/2026/),
+  which took place March 23–26 in Tübingen, Germany. _(Mar 2026)_
 
 - **Tutorial:** I lectured on topics from our new book at ICCV 2025 in
   sunny Honolulu, Hawaii
   [(link)](https://iccv.thecvf.com/virtual/2025/tutorial/2852). _(Oct 2025)_
 
+- **Accepted Papers:** NeurIPS 2025 accepted two of our papers. In [On the Edge of Memorization in Diffusion Models](https://arxiv.org/abs/2508.17689),
+  we analyzed when diffusion models memorize their training data and when they generalize.
+  In [Beyond Scores: Proximal Diffusion Models](https://arxiv.org/abs/2507.08956),
+  we used proximal operators to reduce the number of function evaluations needed at sampling time. _(Sep 2025)_
+
 - **New Job:** I started as a postdoc at UC Berkeley! _(Sep 2025)_
+
+- **Book Release:** We released version 1.0 of our open-source book, [Learning Deep Representations of Data Distributions](https://ma-lab-berkeley.github.io/deep-representation-learning-book/).
+  We covered foundations in information theory and optimization, with applications to transformers
+  and contrastive learning. Chapters 3 and 6 presented our perspective on diffusion,
+  which [Kevin Murphy recommended](https://x.com/sirbayes/status/1960358766270107807). _(Aug 2025)_
 
 - **2nd Conference on Parsimony and Learning:** I co-organized the second
   [Conference on Parsimony and Learning (CPAL)](https://2025.cpal.cc). Thanks to all

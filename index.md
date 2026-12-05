@@ -2,39 +2,19 @@
 layout: home
 ---
 
-{% include contact.html %}
+<div class="home-intro">
+  <img class="home-portrait" src="{{ '/assets/sam2025.png' | relative_url }}" alt="Sam Buchanan" width="489" height="489">
+  <div markdown="1">
 
-I am a postdoctoral scholar at the [University of California,
-Berkeley](https://berkeley.edu).
-Previously, I was at [TTIC](https://ttic.edu), after finishing my PhD in
-Electrical Engineering at [Columbia University](https://ee.columbia.edu).
+I am a researcher at [Reflection](https://reflection.ai/).
+Previously, I spent time at [UC Berkeley](https://berkeley.edu/) and
+[TTIC](https://ttic.edu/), after finishing my PhD in Electrical Engineering
+at [Columbia University](https://ee.columbia.edu).
 
 My research focuses on efficiency in large model training.
 I work on optimization and model architecture improvements that make
 better use of data and compute as we scale up, spanning implementation,
 algorithm design, and mathematical foundations.
 
-## Recent Highlights
-
-- **Book Release:** We have released version 1.0 of our new fully-open-source
-  book on representation learning with deep networks
-  [(link)](https://ma-lab-berkeley.github.io/deep-representation-learning-book/).
-  It covers theoretical foundations from information theory to optimization as
-  well as concrete applications such as transformers and contrastive learning.
-  The book is full of new perspectives from our recent research---check out
-  Chapters 3 and 6 for our take on diffusion, endorsed by the great [Kevin
-  Murphy](https://x.com/sirbayes/status/1960358766270107807)!
-
-- **Accepted Papers:** Two papers accepted to NeurIPS 2025! One on a theoretical analysis of
-  memorization and generalization in diffusion models [(link)](https://arxiv.org/abs/2508.17689), and one on
-  building diffusion models with proximal operators, leading to fewer NFEs at
-  sampling time [(link)](https://arxiv.org/abs/2507.08956).  _(Sep 2025)_
-
-## Upcoming Events
-
-- **3rd Conference on Parsimony and Learning:** I am co-organizing the third
-  [Conference on Parsimony and Learning (CPAL)](https://cpal.cc). This year, the
-  conference will be held in Tübingen, Germany. Please consider attending!
-
-
-## [Past Updates]({{ site.baseurl }}/past_updates)
+  </div>
+</div>

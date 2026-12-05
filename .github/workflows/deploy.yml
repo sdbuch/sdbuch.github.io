@@ -23,7 +23,7 @@ jobs:
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '2.7.2'  # Match your .ruby-version
+          ruby-version: '2.7.8'
           bundler-cache: true  # Installs gems from Gemfile.lock and caches them
 
       - name: Build Jekyll site
